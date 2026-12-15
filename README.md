@@ -91,6 +91,7 @@
 
 - **[Coursera: Robotics Specialization](https://www.coursera.org/specializations/robotics)** - A series of courses on robotics fundamentals.
 - **[MIT OpenCourseWare: Robotics](https://ocw.mit.edu/courses/mechanical-engineering/2-12-introduction-to-robotics-fall-2005/)** - Free course materials on robotics from MIT.
+- **[Mr. Adamms' Lab](https://mradammslab.com/labs/)** - Nine free, ad-free interactive browser simulators for robotics sensors and control loops with printable worksheets.
 - **[Khan Academy: Robotics Basics](https://www.khanacademy.org/)** - Beginner-friendly content on robotics.
 - **[YouTube Robotics Channels](https://www.youtube.com/)** - Channels like [Boston Dynamics](https://www.youtube.com/user/BostonDynamics) and [Robotics Hub](https://www.youtube.com/).
 - **[Robot Academy](https://robotacademy.net.au/)** - Free robotics courses for beginners and professionals.
